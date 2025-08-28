@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Character Counter Vezba</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="shortcut icon" href="assets/images/favicon-32x32.png" type="image/x-icon">
+</head>
+<body>
+    <div class="container">
+        <nav class="nav">
+            <img src="assets/images/logo-dark-theme.svg" alt="Logo" class="logo">
+            <img src="assets/images/logo-light-theme.svg" alt="Logo" class="light-logo hidden">
+            <button class="light-dark-button">
+                <img src="assets/images/icon-sun.svg" alt="Light and Dark Mode Icons" class="light-mode">
+                <img src="assets/images/icon-moon.svg" alt="Light and Dark Mode Icons" class="dark-mode hidden">
+            </button>
+        </nav>
+        <header class="header">
+            <h1 class="header-text">
+                Analyze your text in real-time.
+            </h1>
+        </header>
+        <main class="main">
+            <section class="text-area-section">
+                <textarea name="text-area" id="text-area" class="text-area" placeholder="Start typing here... (or paste your text)"></textarea>
+                <p class="limit-reached hidden">
+                    <span class="limit-img"><img src="assets/images/icon-info.svg" alt="Info Icon"></span>Limit reached! Your text exceeds 300 characters.
+                </p>
+                <div class="checkbox-area">
+                    <div class="checkbox-one">
+                        <input type="checkbox" name="text-area-checkbox-one" id="text-area-checkbox-one" class="text-area-checkbox exclude-spaces">
+                        <label for="text-area-checkbox-one">Exclude Spaces</label>
+                    </div>
+                    <div class="checkbox-two">
+                        <input type="checkbox" name="text-area-checkbox-two" id="text-area-checkbox-two" class="text-area-checkbox set-char-limit">
+                        <label for="text-area-checkbox-two">Set Character Limit</label>
+                    </div>
+                    <div class="character-limit hidden">
+                        <input type="text" class="input-number" name="input-number" class="input-number">
+                    </div>
+                    <p class="reading-time">Approx. reading time <span class="random-sign hidden">&#60;</span><span class="reading-time-number">0</span> <span class="minutes">minutes</span></p>
+                </div>
+            </section>
+            <section class="results-section">
+                <div class="result total-characters">
+                    <div class="result-number total-char-numbers">0</div>
+                    <div class="result-name">Total Characters</div>
+                </div>
+                <div class="result word-count">
+                    <div class="result-number total-word-count">0</div>
+                    <div class="result-name">Word Count</div>
+                </div>
+                <div class="result sentence-count">
+                    <div class="result-number total-sentence-count">0</div>
+                    <div class="result-name">Sentence Count</div>
+                </div>
+            </section>
+            <section class="letter-density-section">
+                <h3 class="letter-density">Letter Density</h3>
+                <p class="no-characters">No characters found. Start typing to see letter density.</p>
+                <div class="letter-density-div"></div>
+                <button class="see-more-button hidden" aria-expanded="false"><span class="button-span">See More</span> 
+                    <span class="down-arrow">
+                        <svg fill="#FFFFFF" height="25px" width="14px" version="1.1" id="Layer_1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" 
+                                viewBox="0 0 511.787 511.787" xml:space="preserve">
+                            <g>
+                                <g>
+                                    <path d="M508.667,125.707c-4.16-4.16-10.88-4.16-15.04,0L255.76,363.573L18,125.707c-4.267-4.053-10.987-3.947-15.04,0.213
+                                        c-3.947,4.16-3.947,10.667,0,14.827L248.293,386.08c4.16,4.16,10.88,4.16,15.04,0l245.333-245.333
+                                        C512.827,136.693,512.827,129.867,508.667,125.707z" fill="#fff" class="svg-fill"/>
+                                </g>
+                            </g>
+                        </svg>
+                    </span>
+                </button>
+            </section>
+        </main>
+    </div>
+    <script src="main.js"></script>
+</body>
+</html>
